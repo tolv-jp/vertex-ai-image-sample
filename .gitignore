@@ -1,0 +1,18 @@
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+vendor
+credentials
+!.gitignore
+
+# Build outputs
+src/out/*
+!src/out/.gitkeep
+src/credentials/*
+!src/credentials/.gitkeep

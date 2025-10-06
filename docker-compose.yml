@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: ./app/Dockerfile
+    container_name: php-sample-app
+    image: php-vertex-sample-php84-fpm
+    volumes:
+      - ./src/:/var/www
